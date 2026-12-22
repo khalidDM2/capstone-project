@@ -72,3 +72,12 @@ function App() {
 }
 
 export default App;
+<section>
+  <h2>Send Feedback</h2>
+  <form action="https://formspree.io/f/YOUR_ENDPOINT_ID" method="POST">
+    <input type="text" name="name" placeholder="Your name" required />
+    <input type="email" name="email" placeholder="Your email" required />
+    <textarea name="message" placeholder="Message..." required />
+    <button type="submit">Send</button>
+  </form>
+</section>
